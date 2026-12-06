@@ -6,7 +6,7 @@ Determine the required feed flow rates for a continuous industrial mixing system
 
 ## 2. Engineering Assumptions
 
-- Steady-state operation
+- Steady-state operation 
 - No material losses
 - No chemical reactions
 - Homogeneous mixing
