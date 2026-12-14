@@ -30,3 +30,15 @@ A food manufacturing company requires a continuous mixing system to produce a su
 ## Project Status
 
 In progress.
+
+## Process Flow Diagram (PFD)
+
+![Industrial Mixing System](PFD-001_Industrial_Mixing_System.drawio.png)
+
+**Drawing number:** PFD-001
+
+**Revision:** 00
+
+**Status:** Conceptual design
+
+
