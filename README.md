@@ -11,7 +11,7 @@ This portfolio documents my practical engineering projects and continuous profes
 ## Projects
 
 - Mass and energy balances
-- Pump and pipe sizing
+- Pump and pipe sizing.
 - Heat exchanger design
 - Process simulation
 - Process flow diagrams (PFD & P&ID)
